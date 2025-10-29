@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Menu</title>
+  <title>Hair HealthCare Menu</title>
+  <link rel="icon" type="image/png"href="https://img.freepik.com/premium-vector/hhc-letter-logo-design_955695-34985.jpg">
+  <link rel="stylesheet" href="./project.css">
   <style>
     body {
   margin: 0;
@@ -64,6 +66,41 @@
      height: 100vh;
      width: 100%;
     }
+  .social-section {
+  margin: 20px 0 0 0;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+.social-section p {
+  margin-right: 13px;
+  font-size: 1rem;
+}
+.social-section a {
+  color: #fff;
+  font-size: 1.4rem;
+  margin-right: 14px;
+}
+.social-section a:hover {
+  color: #69bb89;
+}
+.footer-copy {
+  text-align: center;
+  margin: 21px 0 0 0;
+  font-size: 1rem;
+  opacity: .84;
+}
+
+@media (max-width: 950px) {
+  .footer-columns {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .footer-container {
+    padding: 0 14px;
+  }
+}
 
   </style>
 </head>
@@ -74,54 +111,90 @@
   <div class="menu-container">
     <div class="left">
       <h4>WHAT WE DO</h4>
-      <button class="btn">My Plan</button>
-      <button class="btn">Hair Test™</button>
-      <button class="btn">Money Back Guarantee</button>
-      <button class="btn">Traya Combos</button>
-      <button class="btn">Log In</button>
-      <button class="btn">Referral</button>
-      <button class="btn">PRODUCTS →</button>
+      <a href="./index.html"><button class="btn" style="color: black;">My Plan</button></a>
+      <a href="./hairtest.html"><button class="btn" style="color: black;">Hair Test™</button></a>
+      <a href="./moneyback.html"><button class="btn" style="color: black;">Money Back Guarantee</button></a>
+      <a href="./combo.html"><button class="btn" style="color: black;">HairCare Products Combos</button></a>
+      <a href="./login.html"><button class="btn" style="color: black;">Log In</button></a> 
+      <a href="./refrals.html"><button class="btn" style="color: black;">Referral</button></a>
+      <a href="./product.html"><button class="btn" style="color: black;">PRODUCTS →</button></a>
     </div>
 
     <div class="right">
       <h4>HOW WE DO IT</h4>
-      <span>Traya Science</span>
-      <span>Ingredients</span>
-      <span>Reviews</span>
-      <span>Hero's Page</span>
+      <a href="./Hair_science.html"><span>HairCare Science</span></a>
+      <a href="./Hair_Care_ingredians.html"><span>Ingredients</span></a>
+      <a href="./reviews.html"> <span>Reviews</span></a>
+      <a href="./heropage.html"><span>Hero's Page</span></a>
+      <a href="./hair science.html"><span>Haircare Source</span></a>
 
       <h4>WHO WE ARE</h4>
-      <span>About Us</span>
-      <span>Blog</span>
+      <a href="./Aboutus.html"><span>About Us</span></a>
+       <a href="./Blog.html"><span>Blog</span></a>
 
       <h4>GET IN TOUCH</h4>
       <div class="socials">
    <div class="footer-social">
 
-  <a href="https://www.instagram.com/traya.health" target="_blank">
+  <a href="https://www.instagram.com" target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" />
   </a>
 
-  <a href="https://www.linkedin.com/company/trayahealth" target="_blank">
+  <a href="https://www.linkedin.com/company" target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" alt="LinkedIn" />
   </a>
 
-  <a href="https://twitter.com/trayahealth" target="_blank">
+  <a href="https://twitter.com" target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter" />
   </a>
 
-  <a href="https://www.facebook.com/traya.health" target="_blank">
+  <a href="https://www.facebook.com" target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook" />
   </a>
 
-  <a href="https://www.youtube.com/@TrayaHealth" target="_blank">
+  <a href="https://www.youtube.com" target="_blank">
     <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube" />
   </a>
 </div>
+
       </div>
     </div>
   </div>
   </div>
+   <div id="gemini-icon" onclick="openChat()">
+    <img  src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/gemini-color.png" />
+  </div>
+
+  <div class="chatbox hidden" id="chatbox">
+    <div class="chat-header">
+      <span><h2>Hair Health Care AI Assistant🤖</h2></span>
+      <button onclick="closeChat()">✖</button>
+    </div>
+    <div id="chat-log" class="chat-log">
+      <div class="bot-msg">Hello! I'm Hair Health Care's AI assistant. Ask me anything about hair health, treatments, or our products!</div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="user-input" placeholder="Ask about hair health..." />
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+<script src="script.js"></script>
+
+ <script>
+  // Select elements
+  const aiButton = document.querySelector(".ai-button");
+  const aiChat = document.querySelector(".ai-chat");
+
+  // Toggle chat open/close
+  aiButton.addEventListener("click", () => {
+    if (aiChat.style.display === "block") {
+      aiChat.style.display = "none";
+    } else {
+      aiChat.style.display = "block";
+    }
+  });
+</script>
+
 </body>
 </html>
 

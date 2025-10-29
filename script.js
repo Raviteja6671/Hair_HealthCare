@@ -2,7 +2,7 @@ function openChat() {
   document.getElementById("chatbox").classList.remove("hidden");
   document.getElementById("gemini-icon").style.display = "none";
 
-  // Auto-focus on input
+
   setTimeout(() => {
     document.getElementById("user-input").focus();
   }, 100);
@@ -34,7 +34,7 @@ async function sendMessage() {
 function appendMessage(sender, text) {
   const chatLog = document.getElementById("chat-log");
 
-  const wrapper = document.createElement("div"); // Wrapper to control alignment
+  const wrapper = document.createElement("div");
   const msg = document.createElement("div");
 
   if (sender === "You") {
@@ -50,14 +50,12 @@ function appendMessage(sender, text) {
 }
 
 
-
-// ✅ Add this to enable Enter key to send message
 document.addEventListener("DOMContentLoaded", () => {
   const input = document.getElementById("user-input");
   input.addEventListener("keypress", function (event) {
     if (event.key === "Enter") {
-      event.preventDefault(); // Prevents line break
-      sendMessage();          // Call send message
+      event.preventDefault(); 
+      sendMessage();          
     }
   });
 });

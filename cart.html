@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Cart | Traya HealthCare</title>
+    <link rel="icon" type="image/png"href="https://img.freepik.com/premium-vector/hhc-letter-logo-design_955695-34985.jpg">
+    <title>Your Cart | Hair Health Care</title>
     <link rel="stylesheet" href="./project.css">
     <style>
         body {
@@ -89,8 +90,11 @@
         <nav>
             <a href="./index.html">Home</a>
             <a href="./product.html">Products</a>
+            <a href="./combo.html">HHC.Combo's</a>
             <a href="./cart.html">
-                <img src="https://cdn-icons-png.flaticon.com/512/3144/3144456.png" alt="Cart" height="30px" width="30px">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart-fill" viewBox="0 0 16 16">
+                <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                </svg> 
                 <span id="cart-count">0</span>
             </a>
         </nav>
@@ -179,11 +183,11 @@
 
   <div class="chatbox hidden" id="chatbox">
     <div class="chat-header">
-      <span><h2>Traya AI Assistant🤖</h2></span>
+      <span><h2>Hair health care AI Assistant🤖</h2></span>
       <button onclick="closeChat()">✖</button>
     </div>
     <div id="chat-log" class="chat-log">
-      <div class="bot-msg">Hello! I'm Traya's AI assistant. Ask me anything about hair health, treatments, or our products!</div>
+      <div class="bot-msg">Hello! I'm Hair Health Care AI assistant. Ask me anything about hair health, treatments, or our products!</div>
     </div>
     <div class="chat-input-area">
       <input type="text" id="user-input" placeholder="Ask about hair health..." />
